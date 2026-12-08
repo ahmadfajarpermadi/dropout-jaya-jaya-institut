@@ -1,0 +1,7 @@
+# .gitignore — dropout-jaya-jaya-institut
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
