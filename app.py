@@ -54,7 +54,6 @@ METRICS = {
     "PR-AUC": "0,9635",
     "Presisi (Dropout)": "0,9058",
     "Recall (Dropout)": "0,8803",
-    "F1 (Dropout)": "0,8929",
     "Jumlah data uji": "726",  # nilai yang diharapkan: 726
 }
 BEST_MODEL = "Random Forest"
@@ -229,7 +228,7 @@ with st.expander("Kinerja model (data uji)"):
         "tidak terlalu optimistis."
     )
     cols = st.columns(4)
-    for col, key in zip(cols, ["Akurasi", "F1 (makro)", "ROC-AUC", "PR-AUC"]):
+    for col, key in zip(cols, ["Akurasi", "F1 (Dropout)", "ROC-AUC", "PR-AUC"]):
         col.metric(key, METRICS[key])
     cols2 = st.columns(3)
     for col, key in zip(
